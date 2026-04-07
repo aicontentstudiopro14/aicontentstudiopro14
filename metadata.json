@@ -1,0 +1,8 @@
+{
+  "name": "ai content studio pro 14",
+  "description": "Professional automated content creation and YouTube management platform.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
